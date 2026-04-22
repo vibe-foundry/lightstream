@@ -1,0 +1,19 @@
+/target
+/data
+broker.log
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+e2e/reports/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
